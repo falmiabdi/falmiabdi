@@ -6,7 +6,7 @@
 
 <p>I build web and mobile applications that solve real problems.</p>
 
-<a href="https://me.jebugeneraltrading.com/"><img src="https://img.shields.io/badge/Portfolio-Visit-2563EB?style=for-the-badge" alt="Portfolio" /></a>
+<a href="https://me.jebugeneratradingplc.com/"><img src="https://img.shields.io/badge/Portfolio-Visit-2563EB?style=for-the-badge" alt="Portfolio" /></a>
 <a href="https://t.me/jebuts"><img src="https://img.shields.io/badge/Telegram-Contact-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
 
 </div>
@@ -43,7 +43,7 @@ I want to build simple, useful software that makes everyday work easier.
 <td width="50%" valign="top">
 <img src="images/aplusfinder.png" width="100%" alt="A+ Finder home page" />
 <h3>📱 A+ Finder</h3>
-<p>Learning platform for 45 Ethiopian universities with notes, past exams, video lessons and an AI tutor.</p>
+<p>Learning platform for Ethiopian universities with notes, past exams, video lessons and an AI tutor.</p>
 <p><code>Flutter</code> <code>Express</code> <code>Prisma</code> <code>PostgreSQL</code></p>
 <p>🟢 Live · 🔒 Private code · <a href="https://aplusfinder.com">Website</a></p>
 </td>
@@ -64,15 +64,32 @@ I want to build simple, useful software that makes everyday work easier.
 <p>🟢 Live · 🔒 Private code · <a href="https://ogeti-coffee.aplusfinder.com/">Website</a></p>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<img src="images/hachalu.png" width="100%" alt="Hachaluu Protocols Suit Gebeya home page" />
+<h3>👔 Hachaluu Protocols — Suit Gebeya</h3>
+<p>Ready-made garments and custom tailoring with order tracking, online in Shashamane.</p>
+<p><code>Next.js</code> <code>React</code> <code>Tailwind CSS</code> <code>Express</code></p>
+<p>🟢 Live · 🔒 Private code · <a href="https://web-zeta-liart-zllzdeam9f.vercel.app/">Website</a></p>
+</td>
+<td width="50%" valign="top">
+<img src="images/ethiodiasphora.png" width="100%" alt="Ethio Diasphora home page" />
+<h3>🌍 Ethio Diasphora</h3>
+<p>Connects Ethiopian diaspora investors with local business owners seeking investment.</p>
+<p><code>Next.js</code> <code>React</code> <code>Tailwind CSS</code> <code>NestJS</code></p>
+<p>🟡 In development · 🔒 Private code · <a href="https://ethiodiasphora-frontend-ty5f-five.vercel.app/">Website</a></p>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top" align="center">
+<img src="images/legash.png" style="width:100%;max-width:440px" alt="Legash home page" />
+<h3>🩸 Legash</h3>
+<p style="max-width:620px;margin:0 auto">Blood donation and blood bank management connecting donors, hospitals and blood banks — requests, campaigns and notifications.</p>
+<p><code>Flutter</code> <code>Node.js</code> <code>Express</code> <code>MongoDB</code> <code>FCM</code></p>
+<p>🟡 In development · <a href="https://github.com/Legash-Team">GitHub</a> · <a href="https://legash-frontend.vercel.app/">Website</a></p>
+</td>
+</tr>
 </table>
-
-### More Projects
-
-| Project | What it does | Tech | Status |
-|---|---|---|---|
-| [Hachalu Protocol](https://web-zeta-liart-zllzdeam9f.vercel.app/) | Ready-made garments and custom tailoring with order tracking | Next.js, React, Tailwind, Express | 🟢 Live |
-| [Legash](https://legash-frontend.vercel.app/) · [GitHub](https://github.com/Legash-Team) | Connects blood donors and hospitals | Flutter, Node.js, Express, MongoDB, FCM | 🟡 In development |
-| [EthioDiaspora](https://ethiodiasphora-frontend-ty5f-five.vercel.app/) | Connects diaspora investors with local business owners | Next.js, React, Tailwind, NestJS | 🟡 In development |
 
 ---
 
@@ -110,7 +127,7 @@ I want to build simple, useful software that makes everyday work easier.
 
 <p>Do you need a web or mobile app? I'm open to collaboration.</p>
 
-<a href="https://me.jebugeneraltrading.com/"><img src="https://img.shields.io/badge/View-My%20Portfolio-2563EB?style=for-the-badge" alt="View my portfolio" /></a>
+<a href="https://me.jebugeneratradingplc.com/"><img src="https://img.shields.io/badge/View-My%20Portfolio-2563EB?style=for-the-badge" alt="View my portfolio" /></a>
 <a href="https://t.me/jebuts"><img src="https://img.shields.io/badge/Message%20me-Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Message me on Telegram" /></a>
 <a href="https://github.com/falmiabdi?tab=followers"><img src="https://img.shields.io/github/followers/falmiabdi?style=for-the-badge&label=Followers" alt="GitHub followers" /></a>
 
