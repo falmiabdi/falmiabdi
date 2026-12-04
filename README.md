@@ -1,4 +1,4 @@
-<div align="center">
+﻿<div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=220&section=header&text=Falmi%20Abdi&fontSize=60&fontColor=ffffff" width="100%" alt="Falmi Abdi banner" />
 
@@ -14,24 +14,24 @@
 <table>
 <tr>
 <td width="36%" valign="middle" align="center">
-<img src="images/photo-spare-parts.gif" width="100%" alt="Falmi Abdi — my photo rebuilt from spare parts that break apart and fly back together" />
-<p align="center"><em style="font-family:'JetBrains Mono',ui-monospace,monospace;font-size:12px">my photo — broken into spare parts, then rebuilt</em></p>
+<img src="images/photo-spare-parts.gif" width="100%" alt="Falmi Abdi â€” my photo rebuilt from spare parts that break apart and fly back together" />
+<p align="center"><em style="font-family:'JetBrains Mono',ui-monospace,monospace;font-size:12px">my photo â€” broken into spare parts, then rebuilt</em></p>
 </td>
 <td width="64%" valign="middle">
 
-## 🎯 My Mission
+## ðŸŽ¯ My Mission
 
 I want to build simple, useful software that makes everyday work easier.
 
-## 👨‍💻 About Me
+## ðŸ‘¨â€ðŸ’» About Me
 
-- 💻 Software Engineer building **web and mobile apps**
-- 🚀 **5 live projects**, including 2 mobile apps
-- 🏢 Jebu General Trading PLC
-- 🤝 Open to collaboration
-- ⚡ Motto: *Keep trying. Failure is a step toward success.*
+- ðŸ’» Software Engineer building **web and mobile apps**
+- ðŸš€ **5 live projects**, including 2 mobile apps
+- ðŸ¢ Jebu General Trading PLC
+- ðŸ¤ Open to collaboration
+- âš¡ Motto: *Keep trying. Failure is a step toward success.*
 
-### Build → Test → Deploy → Improve
+### Build â†’ Test â†’ Deploy â†’ Improve
 
 </td>
 </tr>
@@ -40,71 +40,71 @@ I want to build simple, useful software that makes everyday work easier.
 
 ---
 
-<h2 align="center">🚀 What I've Built</h2>
+<h2 align="center">ðŸš€ What I've Built</h2>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 <img src="images/dawolife.png" width="100%" alt="DawoLife home page" />
-<h3>📱 DawoLife</h3>
+<h3>ðŸ“± DawoLife</h3>
 <p>Marketplace for finding property and vehicles for sale or rent.</p>
 <p><code>Flutter</code> <code>Next.js</code> <code>Node.js</code> <code>PostgreSQL</code></p>
-<p>🟢 Live · 🔒 Private code · <a href="https://dawolife.jebugeneraltrading.com">Website</a> · <a href="https://play.google.com/store/apps/details?id=com.dawolife.mobile">Google Play</a></p>
+<p>ðŸŸ¢ Live Â· ðŸ”’ Private code Â· <a href="https://dawolife.jebugeneraltrading.com">Website</a> Â· <a href="https://play.google.com/store/apps/details?id=com.dawolife.mobile">Google Play</a></p>
 </td>
 <td width="50%" valign="top">
 <img src="images/aplusfinder.png" width="100%" alt="A+ Finder home page" />
-<h3>📱 A+ Finder</h3>
+<h3>ðŸ“± A+ Finder</h3>
 <p>Learning platform for Ethiopian universities with notes, past exams, video lessons and an AI tutor.</p>
 <p><code>Flutter</code> <code>Express</code> <code>Prisma</code> <code>PostgreSQL</code></p>
-<p>🟢 Live · 🔒 Private code · <a href="https://aplusfinder.com">Website</a></p>
+<p>ðŸŸ¢ Live Â· ðŸ”’ Private code Â· <a href="https://aplusfinder.com">Website</a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <img src="images/jebu.png" width="100%" alt="Jebu General Trading home page" />
-<h3>🏢 Jebu General Trading</h3>
+<h3>ðŸ¢ Jebu General Trading</h3>
 <p>Company website presenting software services, products, team and contacts.</p>
 <p><code>Next.js</code> <code>TypeScript</code> <code>Tailwind CSS</code></p>
-<p>🟢 Live · 🔒 Private code · <a href="https://jebugeneraltrading.com/">Website</a></p>
+<p>ðŸŸ¢ Live Â· ðŸ”’ Private code Â· <a href="https://jebugeneraltrading.com/">Website</a></p>
 </td>
 <td width="50%" valign="top">
 <img src="images/ogeti.png" width="100%" alt="Ogeti Coffee home page" />
-<h3>☕ Ogeti Coffee</h3>
+<h3>â˜• Ogeti Coffee</h3>
 <p>Website for an Ethiopian coffee house, with menu, gallery and contact form.</p>
 <p><code>Next.js</code> <code>React</code></p>
-<p>🟢 Live · 🔒 Private code · <a href="https://ogeti-coffee.aplusfinder.com/">Website</a></p>
+<p>ðŸŸ¢ Live Â· ðŸ”’ Private code Â· <a href="https://ogeti-coffee.aplusfinder.com/">Website</a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <img src="images/hachalu.png" width="100%" alt="Hachaluu Protocols Suit Gebeya home page" />
-<h3>👔 Hachaluu Protocols — Suit Gebeya</h3>
+<h3>ðŸ‘” Hachaluu Protocols â€” Suit Gebeya</h3>
 <p>Ready-made garments and custom tailoring with order tracking, online in Shashamane.</p>
 <p><code>Next.js</code> <code>React</code> <code>Tailwind CSS</code> <code>Express</code></p>
-<p>🟢 Live · 🔒 Private code · <a href="https://web-zeta-liart-zllzdeam9f.vercel.app/">Website</a></p>
+<p>ðŸŸ¢ Live Â· ðŸ”’ Private code Â· <a href="https://web-zeta-liart-zllzdeam9f.vercel.app/">Website</a></p>
 </td>
 <td width="50%" valign="top">
 <img src="images/ethiodiasphora.png" width="100%" alt="Ethio Diasphora home page" />
-<h3>🌍 Ethio Diasphora</h3>
+<h3>ðŸŒ Ethio Diasphora</h3>
 <p>Connects Ethiopian diaspora investors with local business owners seeking investment.</p>
 <p><code>Next.js</code> <code>React</code> <code>Tailwind CSS</code> <code>NestJS</code></p>
-<p>🟡 In development · 🔒 Private code · <a href="https://ethiodiasphora-frontend-ty5f-five.vercel.app/">Website</a></p>
+<p>ðŸŸ¡ In development Â· ðŸ”’ Private code Â· <a href="https://ethiodiasphora-frontend-ty5f-five.vercel.app/">Website</a></p>
 </td>
 </tr>
 <tr>
 <td colspan="2" valign="top" align="center">
 <img src="images/legash.png" style="width:100%;max-width:440px" alt="Legash home page" />
-<h3>🩸 Legash</h3>
-<p style="max-width:620px;margin:0 auto">Blood donation and blood bank management connecting donors, hospitals and blood banks — requests, campaigns and notifications.</p>
+<h3>ðŸ©¸ Legash</h3>
+<p style="max-width:620px;margin:0 auto">Blood donation and blood bank management connecting donors, hospitals and blood banks â€” requests, campaigns and notifications.</p>
 <p><code>Flutter</code> <code>Node.js</code> <code>Express</code> <code>MongoDB</code> <code>FCM</code></p>
-<p>🟡 In development · <a href="https://github.com/Legash-Team">GitHub</a> · <a href="https://legash-frontend.vercel.app/">Website</a></p>
+<p>ðŸŸ¡ In development Â· <a href="https://github.com/Legash-Team">GitHub</a> Â· <a href="https://legash-frontend.vercel.app/">Website</a></p>
 </td>
 </tr>
 </table>
 
 ---
 
-<h2 align="center">🛠️ Technology Stack</h2>
+<h2 align="center">ðŸ› ï¸ Technology Stack</h2>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=ts,js,cpp,dart,flutter,react,nextjs,tailwind,nodejs,express,nestjs,postgres,mongodb,prisma,firebase,vercel,github&perline=9" alt="TypeScript, JavaScript, C++, Dart, Flutter, React, Next.js, Tailwind CSS, Node.js, Express, NestJS, PostgreSQL, MongoDB, Prisma, Firebase, Vercel, GitHub" />
@@ -124,7 +124,7 @@ I want to build simple, useful software that makes everyday work easier.
 
 ---
 
-<h2 align="center">📊 GitHub Activity</h2>
+<h2 align="center">ðŸ“Š GitHub Activity</h2>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=falmiabdi&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
@@ -134,7 +134,7 @@ I want to build simple, useful software that makes everyday work easier.
 
 <div align="center">
 
-<h2>🤝 Let's Build Together</h2>
+<h2>ðŸ¤ Let's Build Together</h2>
 
 <p>Do you need a web or mobile app? I'm open to collaboration.</p>
 
