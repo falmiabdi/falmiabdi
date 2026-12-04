@@ -15,7 +15,7 @@
 <tr>
 <td width="36%" valign="middle" align="center">
 <img src="images/photo-spare-parts.gif" width="100%" alt="Falmi Abdi — my photo rebuilt from spare parts that break apart and fly back together" />
-<p align="center"><sub>my photo — broken into spare parts, then rebuilt</sub></p>
+<p align="center"><em style="font-family:'JetBrains Mono',ui-monospace,monospace;font-size:12px">my photo — broken into spare parts, then rebuilt</em></p>
 </td>
 <td width="64%" valign="middle">
 
