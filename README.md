@@ -10,3 +10,18 @@
 <a href="https://t.me/jebuts"><img src="https://img.shields.io/badge/Telegram-Contact-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
 
 </div>
+---
+
+## 🎯 My Mission
+
+I want to build simple, useful software that makes everyday work easier.
+
+## 👨‍💻 About Me
+
+- 💻 Software Engineer building **web and mobile apps**
+- 🚀 **10 live projects** and a mobile app
+- 🏢 Debo Engineering
+- 🤝 Open to collaboration
+- ⚡ Motto: *Keep trying. Failure is a step toward success.*
+
+### Build → Test → Deploy → Improve
