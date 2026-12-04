@@ -25,3 +25,46 @@ I want to build simple, useful software that makes everyday work easier.
 - ⚡ Motto: *Keep trying. Failure is a step toward success.*
 
 ### Build → Test → Deploy → Improve
+
+---
+
+<h2 align="center">🚀 What I've Built</h2>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>📱 DawoLife</h3>
+<p>Marketplace for finding property and vehicles for sale or rent.</p>
+<p><code>Flutter</code> <code>Next.js</code> <code>Node.js</code> <code>PostgreSQL</code></p>
+<p>🟢 Live · 🔒 Private code · <a href="https://dawolife.jebugeneraltrading.com">Visit</a></p>
+</td>
+<td width="50%" valign="top">
+<h3>📱 A+ Finder</h3>
+<p>University learning portal with notes, video lessons and exam preparation for 44 universities.</p>
+<p><code>Flutter</code> <code>Express</code> <code>Prisma</code> <code>PostgreSQL</code></p>
+<p>🟢 Live · 🔒 Private code · <a href="https://aplusfinder.com">Visit</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>🏢 Jebu General Trading</h3>
+<p>Company website presenting services, team and contacts.</p>
+<p><code>Next.js</code> <code>TypeScript</code> <code>Tailwind CSS</code></p>
+<p>🟢 Live · 🔒 Private code · <a href="https://jebugeneraltrading.com/">Visit</a></p>
+</td>
+<td width="50%" valign="top">
+<h3>☕ Ogeti Coffee</h3>
+<p>Website for an Ethiopian coffee and restaurant brand.</p>
+<p><code>Next.js</code> <code>React</code></p>
+<p>🟢 Live · 🔒 Private code · <a href="https://ogeti-coffee.aplusfinder.com/">Visit</a></p>
+</td>
+</tr>
+</table>
+
+### More Projects
+
+| Project | What it does | Tech | Status |
+|---|---|---|---|
+| [Suit Gebeya](https://web-zeta-liart-zllzdeam9f.vercel.app/) | Online storefront for men's suits and fashion | Next.js, React, Tailwind, Express | 🟢 Live |
+| [Legash](https://legash-frontend.vercel.app/) · [GitHub](https://github.com/Legash-Team) | Blood donation and blood bank management | Flutter, Node.js, Express, MongoDB, FCM | 🟡 In development |
+| [Ethio Diasphora](https://ethiodiasphora-frontend-ty5f-five.vercel.app/) | Connects diaspora investors with local business owners | Next.js, React, Tailwind, NestJS | 🟡 In development |
