@@ -11,7 +11,13 @@
 
 </div>
 
----
+<table>
+<tr>
+<td width="36%" valign="middle" align="center">
+<img src="images/photo-spare-parts.gif" width="100%" alt="Falmi Abdi — my photo rebuilt from spare parts that break apart and fly back together" />
+<p align="center"><sub>my photo — broken into spare parts, then rebuilt</sub></p>
+</td>
+<td width="64%" valign="middle">
 
 ## 🎯 My Mission
 
@@ -26,6 +32,11 @@ I want to build simple, useful software that makes everyday work easier.
 - ⚡ Motto: *Keep trying. Failure is a step toward success.*
 
 ### Build → Test → Deploy → Improve
+
+</td>
+</tr>
+</table>
+<br>
 
 ---
 
