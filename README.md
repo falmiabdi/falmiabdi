@@ -20,7 +20,7 @@ I want to build simple, useful software that makes everyday work easier.
 
 - 💻 Software Engineer building **web and mobile apps**
 - 🚀 **10 live projects** and a mobile app
-- 🏢 Debo Engineering
+- 🏢 Jebu General Trading PLc
 - 🤝 Open to collaboration
 - ⚡ Motto: *Keep trying. Failure is a step toward success.*
 
