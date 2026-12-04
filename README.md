@@ -68,3 +68,22 @@ I want to build simple, useful software that makes everyday work easier.
 | [Suit Gebeya](https://web-zeta-liart-zllzdeam9f.vercel.app/) | Online storefront for men's suits and fashion | Next.js, React, Tailwind, Express | 🟢 Live |
 | [Legash](https://legash-frontend.vercel.app/) · [GitHub](https://github.com/Legash-Team) | Blood donation and blood bank management | Flutter, Node.js, Express, MongoDB, FCM | 🟡 In development |
 | [Ethio Diasphora](https://ethiodiasphora-frontend-ty5f-five.vercel.app/) | Connects diaspora investors with local business owners | Next.js, React, Tailwind, NestJS | 🟡 In development |
+---
+
+<h2 align="center">🛠️ Technology Stack</h2>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,cpp,dart,flutter,react,nextjs,tailwind,nodejs,express,nestjs,postgres,mongodb,prisma,firebase,vercel,github&perline=9" alt="TypeScript, JavaScript, C++, Dart, Flutter, React, Next.js, Tailwind CSS, Node.js, Express, NestJS, PostgreSQL, MongoDB, Prisma, Firebase, Vercel, GitHub" />
+</p>
+
+<div align="center">
+
+| Area | Technologies |
+|---|---|
+| Mobile | Flutter, Dart |
+| Frontend | Next.js, React, TypeScript, JavaScript, Tailwind CSS |
+| Backend | Node.js, Express, NestJS |
+| Database | PostgreSQL, MongoDB, Prisma |
+| Services and tools | Firebase Cloud Messaging, Vercel,, GitHub |
+
+</div>
