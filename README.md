@@ -2,14 +2,15 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=220&section=header&text=Falmi%20Abdi&fontSize=60&fontColor=ffffff" width="100%" alt="Falmi Abdi banner" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Software+Engineer;Web+%26+Mobile+App+Developer;10+Live+Projects" alt="Software Engineer, Web and Mobile App Developer" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Software+Engineer;Web+%26+Mobile+App+Developer;5+Live+Projects" alt="Software Engineer, Web and Mobile App Developer" />
 
 <p>I build web and mobile applications that solve real problems.</p>
 
-<a href="https://me.Jebugeneraltrading.com/"><img src="https://img.shields.io/badge/Portfolio-Visit-2563EB?style=for-the-badge" alt="Portfolio" /></a>
+<a href="https://me.jebugeneraltrading.com/"><img src="https://img.shields.io/badge/Portfolio-Visit-2563EB?style=for-the-badge" alt="Portfolio" /></a>
 <a href="https://t.me/jebuts"><img src="https://img.shields.io/badge/Telegram-Contact-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
 
 </div>
+
 ---
 
 ## 🎯 My Mission
@@ -19,8 +20,8 @@ I want to build simple, useful software that makes everyday work easier.
 ## 👨‍💻 About Me
 
 - 💻 Software Engineer building **web and mobile apps**
-- 🚀 **10 live projects** and a mobile app
-- 🏢 Jebu General Trading PLc
+- 🚀 **5 live projects**, including 2 mobile apps
+- 🏢 Jebu General Trading PLC
 - 🤝 Open to collaboration
 - ⚡ Motto: *Keep trying. Failure is a step toward success.*
 
@@ -33,30 +34,34 @@ I want to build simple, useful software that makes everyday work easier.
 <table>
 <tr>
 <td width="50%" valign="top">
+<img src="images/dawolife.png" width="100%" alt="DawoLife home page" />
 <h3>📱 DawoLife</h3>
 <p>Marketplace for finding property and vehicles for sale or rent.</p>
 <p><code>Flutter</code> <code>Next.js</code> <code>Node.js</code> <code>PostgreSQL</code></p>
-<p>🟢 Live · 🔒 Private code · <a href="https://dawolife.jebugeneraltrading.com">Visit</a></p>
+<p>🟢 Live · 🔒 Private code · <a href="https://dawolife.jebugeneraltrading.com">Website</a> · <a href="https://play.google.com/store/apps/details?id=com.dawolife.mobile">Google Play</a></p>
 </td>
 <td width="50%" valign="top">
+<img src="images/aplusfinder.png" width="100%" alt="A+ Finder home page" />
 <h3>📱 A+ Finder</h3>
-<p>University learning portal with notes, video lessons and exam preparation for 44 universities.</p>
+<p>Learning platform for 45 Ethiopian universities with notes, past exams, video lessons and an AI tutor.</p>
 <p><code>Flutter</code> <code>Express</code> <code>Prisma</code> <code>PostgreSQL</code></p>
-<p>🟢 Live · 🔒 Private code · <a href="https://aplusfinder.com">Visit</a></p>
+<p>🟢 Live · 🔒 Private code · <a href="https://aplusfinder.com">Website</a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
+<img src="images/jebu.png" width="100%" alt="Jebu General Trading home page" />
 <h3>🏢 Jebu General Trading</h3>
-<p>Company website presenting services, team and contacts.</p>
+<p>Company website presenting software services, products, team and contacts.</p>
 <p><code>Next.js</code> <code>TypeScript</code> <code>Tailwind CSS</code></p>
-<p>🟢 Live · 🔒 Private code · <a href="https://jebugeneraltrading.com/">Visit</a></p>
+<p>🟢 Live · 🔒 Private code · <a href="https://jebugeneraltrading.com/">Website</a></p>
 </td>
 <td width="50%" valign="top">
+<img src="images/ogeti.png" width="100%" alt="Ogeti Coffee home page" />
 <h3>☕ Ogeti Coffee</h3>
-<p>Website for an Ethiopian coffee and restaurant brand.</p>
+<p>Website for an Ethiopian coffee house, with menu, gallery and contact form.</p>
 <p><code>Next.js</code> <code>React</code></p>
-<p>🟢 Live · 🔒 Private code · <a href="https://ogeti-coffee.aplusfinder.com/">Visit</a></p>
+<p>🟢 Live · 🔒 Private code · <a href="https://ogeti-coffee.aplusfinder.com/">Website</a></p>
 </td>
 </tr>
 </table>
@@ -65,9 +70,10 @@ I want to build simple, useful software that makes everyday work easier.
 
 | Project | What it does | Tech | Status |
 |---|---|---|---|
-| [Suit Gebeya](https://web-zeta-liart-zllzdeam9f.vercel.app/) | Online storefront for men's suits and fashion | Next.js, React, Tailwind, Express | 🟢 Live |
-| [Legash](https://legash-frontend.vercel.app/) · [GitHub](https://github.com/Legash-Team) | Blood donation and blood bank management | Flutter, Node.js, Express, MongoDB, FCM | 🟡 In development |
-| [Ethio Diasphora](https://ethiodiasphora-frontend-ty5f-five.vercel.app/) | Connects diaspora investors with local business owners | Next.js, React, Tailwind, NestJS | 🟡 In development |
+| [Hachalu Protocol](https://web-zeta-liart-zllzdeam9f.vercel.app/) | Ready-made garments and custom tailoring with order tracking | Next.js, React, Tailwind, Express | 🟢 Live |
+| [Legash](https://legash-frontend.vercel.app/) · [GitHub](https://github.com/Legash-Team) | Connects blood donors and hospitals | Flutter, Node.js, Express, MongoDB, FCM | 🟡 In development |
+| [EthioDiaspora](https://ethiodiasphora-frontend-ty5f-five.vercel.app/) | Connects diaspora investors with local business owners | Next.js, React, Tailwind, NestJS | 🟡 In development |
+
 ---
 
 <h2 align="center">🛠️ Technology Stack</h2>
@@ -84,7 +90,7 @@ I want to build simple, useful software that makes everyday work easier.
 | Frontend | Next.js, React, TypeScript, JavaScript, Tailwind CSS |
 | Backend | Node.js, Express, NestJS |
 | Database | PostgreSQL, MongoDB, Prisma |
-| Services and tools | Firebase Cloud Messaging, Vercel,, GitHub |
+| Services and tools | Firebase Cloud Messaging, Vercel, GitHub |
 
 </div>
 
@@ -104,8 +110,8 @@ I want to build simple, useful software that makes everyday work easier.
 
 <p>Do you need a web or mobile app? I'm open to collaboration.</p>
 
-<a href="https://eng-falmi-abdi-portfolio-2580.vercel.app/"><img src="https://img.shields.io/badge/View-My%20Portfolio-2563EB?style=for-the-badge" alt="View my portfolio" /></a>
-<a href="https://t.me/Devloper2580"><img src="https://img.shields.io/badge/Message%20me-Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Message me on Telegram" /></a>
+<a href="https://me.jebugeneraltrading.com/"><img src="https://img.shields.io/badge/View-My%20Portfolio-2563EB?style=for-the-badge" alt="View my portfolio" /></a>
+<a href="https://t.me/jebuts"><img src="https://img.shields.io/badge/Message%20me-Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Message me on Telegram" /></a>
 <a href="https://github.com/falmiabdi?tab=followers"><img src="https://img.shields.io/github/followers/falmiabdi?style=for-the-badge&label=Followers" alt="GitHub followers" /></a>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,100:0F172A&height=120&section=footer" width="100%" alt="" />
