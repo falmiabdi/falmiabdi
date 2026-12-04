@@ -14,8 +14,8 @@
 <table>
 <tr>
 <td width="36%" valign="middle" align="center">
-<img src="images/photo-spare-parts.gif" width="100%" alt="Falmi Abdi — my photo rebuilt from spare parts that break apart and fly back together" />
-<p align="center"><em style="font-family:'JetBrains Mono',ui-monospace,monospace;font-size:12px">my photo — broken into spare parts, then rebuilt</em></p>
+<img src="images/spare-parts-hover.svg" width="100%" alt="Falmi Abdi — my photo, broken into spare parts and rebuilt (plays when you point at it)" />
+<p align="center"><em style="font-family:'JetBrains Mono',ui-monospace,monospace;font-size:12px">my photo — broken into spare parts, then rebuilt · hover to replay</em></p>
 </td>
 <td width="64%" valign="middle">
 
