@@ -87,3 +87,27 @@ I want to build simple, useful software that makes everyday work easier.
 | Services and tools | Firebase Cloud Messaging, Vercel,, GitHub |
 
 </div>
+
+---
+
+<h2 align="center">📊 GitHub Activity</h2>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=falmiabdi&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+</p>
+
+---
+
+<div align="center">
+
+<h2>🤝 Let's Build Together</h2>
+
+<p>Do you need a web or mobile app? I'm open to collaboration.</p>
+
+<a href="https://eng-falmi-abdi-portfolio-2580.vercel.app/"><img src="https://img.shields.io/badge/View-My%20Portfolio-2563EB?style=for-the-badge" alt="View my portfolio" /></a>
+<a href="https://t.me/Devloper2580"><img src="https://img.shields.io/badge/Message%20me-Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Message me on Telegram" /></a>
+<a href="https://github.com/falmiabdi?tab=followers"><img src="https://img.shields.io/github/followers/falmiabdi?style=for-the-badge&label=Followers" alt="GitHub followers" /></a>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,100:0F172A&height=120&section=footer" width="100%" alt="" />
+
+</div>
